@@ -110,7 +110,7 @@ cd my-bookshelf-app
 2. **Set up environment variables**
 ```bash
 cat > .env << EOF
-POSTGRES_USER=bookuser
+POSTGRES_USER=postgres
 POSTGRES_PASSWORD=securepass123
 POSTGRES_DB=bookshelf
 EOF
